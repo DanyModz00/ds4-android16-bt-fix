@@ -1,0 +1,7 @@
+id=ds4_fix
+name=DualShock 4 Input Enable Fix
+version=v1.0
+versionCode=1
+author=DanyModz
+description=Automatically re-enables Sony DualShock 4 (054c:05c4 / 054c:09cc) via IInputManager.enableInputDevice (tx=4) when suppressed on Android 16.
+updateJson=https://raw.githubusercontent.com/DanyModz00/ds4-android16-bt-fix/main/update.json
